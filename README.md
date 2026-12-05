@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @TackyEye
+- 👋 Hi, I’m Rishav
 - 👀 I’m interested in coding
 - 🌱 I’m currently learning more algorithms and Data structures (it's literally infinite)
 - 💞️ I’m looking to collaborate on any kind of projects
